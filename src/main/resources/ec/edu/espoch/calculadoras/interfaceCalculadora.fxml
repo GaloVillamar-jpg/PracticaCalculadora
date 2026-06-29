@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="TOP_CENTER" prefHeight="728.0" prefWidth="693.0" spacing="12" styleClass="main-container" stylesheets="@css/Styles.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ec.edu.espoch.calculadoras.controller.interfaces.ControllerInter">
+
+    <padding>
+        <Insets bottom="25" left="25" right="25" top="20" />
+    </padding>
+
+    <!-- Logo -->
+    <ImageView fitHeight="155" fitWidth="155" preserveRatio="true">
+
+        <image>
+            <Image url="@../../../../image-removebg-preview.png" />
+        </image>
+
+    </ImageView>
+
+    <!-- Título -->
+    <Label styleClass="title-label" text="CALCULADORA ESPOCH" />
+
+    <!-- Tarjeta -->
+    <VBox alignment="CENTER" spacing="18" styleClass="calculator-card">
+
+        <TextField fx:id="txtNumeroUno" promptText="Ingrese el primer número" styleClass="input-field" />
+
+        <TextField fx:id="txtNumeroDos" promptText="Ingrese el segundo número" styleClass="input-field" />
+
+        <Button onAction="#sumarNumeros" styleClass="sum-button" text="SUMAR" />
+
+        <Button onAction="#restarNumeros" styleClass="sum-button" text="RESTAR" />
+
+        <Button onAction="#multiplicarNumeros" styleClass="sum-button" text="MULTIPLICAR" />
+
+        <Button onAction="#dividirNumeros" styleClass="sum-button" text="DIVIDIR" />
+
+        <Label fx:id="lblResultado" styleClass="result-label" text="Resultado:" />
+
+    </VBox>
+
+</VBox>
